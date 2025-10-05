@@ -98,4 +98,36 @@ body{
   font-size: 20px;
   margin-top: 20px;
   display: none;
+
+}
+@media (max-width: 600px) {
+  .card {
+    max-width: 270px;
+  }
+  .weather h1 {
+    font-size: 60px;
+  }
+  .weather h2 {
+    font-size: 35px;
+  }
+}
+@media (max-width: 600px) {
+  .search input{
+    border: none;
+    outline: none;
+    background: #ebfffc;
+    color: #555;
+    padding: 0 0 0 25px;
+    height: 42px;
+    border-radius: 30px;
+    margin-right: 10px;
+    font-size: 16px;
+  }
+  .search button {
+    width: 41px;
+    height: 41px;
+  }
+  .search button img {
+    width: 12px;
+  }
 }
